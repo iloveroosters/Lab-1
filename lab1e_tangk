@@ -1,0 +1,18 @@
+# Karen Tang
+# 2/8/2026
+# Lab 1e - Profile
+
+name = input("Enter your Name: ")
+age = int(input("Enter your Age: "))
+color = input("Enter your favorite color: ")
+hobby = input("Enter a hobby: ")
+roblox = input("Enter your Roblox username: ")
+emoji = input("Enter an emoji (profile picture): ")
+
+print("\n================================")
+print(emoji, name, emoji)
+print("Roblox:" , roblox)
+print("Age:", age)
+print("Hobby:", hobby)
+print("Favorite Color:", color)
+print("================================")

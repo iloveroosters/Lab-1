@@ -1,0 +1,7 @@
+# Karen Tang
+# 2/8/2026
+# Lab 1a - Age
+
+age = int(input("Enter your age: "))
+future_age = age +5
+print("In 5 years, you will be" , future_age, "years old.")
